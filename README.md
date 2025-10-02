@@ -1,2 +1,1 @@
 Minako Koike
-17
